@@ -1,0 +1,19 @@
+ART 167 — Week 12 Responsive Checklist
+Name: Tatiana Monge
+Test widths (PASS/FAIL)
+A) 375px wide (phone)
+  - Nav is easy to tap and not cramped: PASS
+  - Work projects stack or wrap cleanly: PASS
+  - No horizontal scrolling: PASS
+
+B) 768px wide (tablet)
+  - Nav still works and looks clean: PASS
+  - Work projects show 2 columns (if space allows):PASS
+
+C) 1200px wide (desktop)
+  - Text line length stays readable (max-width):PASS
+  - Work projects show 3 columns (if space allows):PASS
+
+Fix log (list at least 2 fixes you made):
+- Fix 1: Added the missing <div class="projects"> wrapper around the three project cards so the flexbox project grid styles would apply correctly. 
+- Fix 2: Moved the responsive media quieries to the bottom of styles.css and added width: 100% to navigation links so they stack correctly without horizontal scrolling.

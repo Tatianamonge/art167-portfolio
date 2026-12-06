@@ -1,0 +1,27 @@
+ART 167 — Week 14 Grid + Effects Checklist
+Name: Tatiana Monge
+
+GRID TESTS (PASS/FAIL)
+A) Desktop (~1200px): projects form multiple columns: PASS
+B) Medium (~800px): grid still looks clean (no overflow): PASS
+C) Phone (~375px): projects become 1 column: PASS
+D) Featured project spans taller on desktop (>=850px): PASS
+E) No horizontal scrolling: PASS
+
+EFFECTS + ACCESSIBILITY (PASS/FAIL)
+F) Project cards have border-radius + box-shadow: PASS
+G) Project cards lift slightly on hover: PASS
+H) Nav links show hover feedback: PASS
+I) Nav links show focus outline when tabbing: PASS
+J) Submit button shows hover + focus feedback: PASS
+K) One animation exists and is subtle: PASS
+L) prefers-reduced-motion rule exists: PASS
+
+FIX LOG (at least 2 fixes or improvements)
+- Fix 1: There was overlapping within the project cards, so i added extra 10 gap which made them readable and ordered right.
+- Fix 2: To add uniqueness to my site, i customized the colors of the shadows so it matched my sites color scheme.
+- Fix 3: Removed the old Flexbox minimum-width rule that prevented project cards from fitting within their Grid columns.
+- Fix 4: Added responsive image and video rules to eliminate horizontal scrolling on the Home, About and Work pages.
+- Fix 5: Made the Contact form responsive and allowed the email address to wrap onto multiple lines.
+- Fix 6: Reduced the container and main padding on phones to give the content more space.
+- Fix 7: After the adjustments, min-hight for header nav border-right had to be shortended so it wouldnt overlap into the sections.

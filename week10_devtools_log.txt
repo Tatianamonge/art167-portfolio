@@ -1,0 +1,37 @@
+ART 167 — Week 10 DevTools Log
+Name: Tatiana Monge
+
+A) Elements panel checks
+1) Selected element:
+  - What I clicked on: <nav>
+  - One CSS rule applied (selector + property): 
+  - Where it comes from (styles.css line/section if you can tell): styles.css
+
+2) Box model check (Computed tab)
+  - Element checked: <main>
+  - Margin/Padding/Border observation: max-width: 950px;, margin: 0 auto;, padding: 20px;, box-sizing: border-box;, display: block;
+
+B) Console panel checks
+3) Any errors? (YES/NO): No
+  - If YES, copy one error line here: 
+  - What it means in plain English:
+
+C) Network panel checks
+4) Confirm styles.css loaded (YES/NO): Yes - 200
+5) Confirm Google Fonts loaded (YES/NO):Yes, Cormorant Garamond, and Belgrano.
+  - If NO, what did you see (404, blocked, wrong link)?
+
+D) Two fixes I made (required)
+Fix 1:
+ - Problem: Missing auto complete attributes in contact.html.
+ - Found using (Elements/Console/Network): Devtools inspection.
+ - File changed: contact.html
+ - What I changed: Added autocomplete="name", autocomplete="email", and autocomplete="tel"
+ - Verified fix in DevTools (how?): Devtools shows the added attributes.
+
+ Fix 2:
+ - Problem: Fix the width container.
+ - Found using (Elements/Console/Network): Exiting full screen with Devtools shows the 990px width.
+ - File changed: styles.css
+ - What I changed: In .container changed width: 990px;, to width: 100%; and max-width: 990px;.
+ - Verified fix in DevTools (how?): Narrowed browser window and adjusts the width.  
