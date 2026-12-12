@@ -135,6 +135,7 @@ header nav a {
 
 /* ===== Week 7: Navigation menu using floats ===== */
 header nav ul {
+  display: flow-root;
   list-style: none;
   margin: 5px;
   padding: 5px;
@@ -150,15 +151,16 @@ header nav a {
   display: flex;
   align-items: center;
   gap: 8px;
-  min-height: 45px;
+  min-height: 52px;
   padding: 10px 14px;
   text-decoration: none;
   border-right: 1.5px solid #430202;
+  transition: background-color 160ms ease;
 }
 
 header nav a:focus {
   outline: 3px solid currentColor;
-  outline-offset: 3px;
+  outline-offset: -3px;
 }
 
 .highlight {
@@ -200,10 +202,6 @@ footer {
   color:#cd96ed
 }
 
-.projects .project {
-  min-width: 0;
-  overflow-wrap: break-word;
-}
 /* ===== Week 12: Responsive breakpoints ===== */
 
 /* Medium screens (900px and below): slightly tighter spacing */
@@ -255,7 +253,7 @@ footer {
 
 /* ===== Week 14: Project card polish ===== */
 .projects .project {
-  min-width: o;
+  min-width: 0;
   overflow-wrap: break-word;
   padding: 16px;
   background-color: #fff;
@@ -267,6 +265,12 @@ footer {
 
 .projects .project h3 {
   margin-top: 0;
+}
+
+.projects .project h4 {
+  font-family: "Slabo 13px", Georgia, serif;
+  font-size: 1.1rem;
+  margin: 16px 0 6px;
 }
 
 .projects .project p {
@@ -291,7 +295,7 @@ header nav a:hover {
 
 header nav a:focus {
   outline: 3px solid currentColor;
-  outline-offset: 2px;
+  outline-offset: -3px;
 }
 
 /* ===== Week 14: Submit button polish ===== */
@@ -331,16 +335,12 @@ button[type="submit"]:focus {
     animation: none !important;
     transition: none !important;
   }
-  .pr.projects .project:hover,
+  .projects .project:hover,
   button[type="submit"]:hover {
     transform: none;
   }
 }
 
-video {
-  max-width: 100%;
-  height: auto;
-}
 /* ===== Responsive content ===== */
 img,
 video {

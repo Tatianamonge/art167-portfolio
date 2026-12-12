@@ -1,0 +1,52 @@
+ART 167 — Final Polish Checklist (Weeks 16–17)
+Name: Tatiana Monge
+
+LIVE LINKS
+- Live site URL: https://tatianamonge.github.io/art167-portfolio/
+- Repo URL: https://github.com/Tatianamonge/art167-portfolio.git
+
+A) REQUIRED UX/UI IMPROVEMENTS (complete at least 5)
+Mark PASS when finished:
+1) Improve spacing/whitespace in at least TWO areas (sections/cards/nav): 
+2) Improve heading clarity/hierarchy (h1/h2/h3 text + spacing): PASS
+3) Improve navigation usability (tap targets + hover/focus clarity): PASS
+4) Improve readability (line-length, line-height, font sizing): PASS
+5) Improve consistency (cards/buttons/links look consistent across pages):
+6) Improve contrast where needed (text on backgrounds): PASS
+7) Improve Work page scanability (clear project titles, consistent card layout): PASS
+(Choose at least 5 total — you can do more.)
+
+B) REQUIRED CODE / MAINTAINABILITY IMPROVEMENTS (complete at least 3)
+Mark PASS when finished:
+1) Re-organize styles.css with clear section comments (Base, Typography, Nav, Layout/Grid, Components, Effects, Media Queries): ____
+2) Remove or comment out unused CSS rules: PASS
+3) Standardize class names / reduce duplicates: ____
+4) Make indentation and formatting consistent across HTML + CSS: PASS
+5) Add or improve helpful comments (not excessive): PASS
+(Choose at least 3 total — you can do more.)
+
+C) SITE-WIDE FUNCTION CHECKS (PASS/FAIL)
+- Nav links work from every page: PASS
+- Responsive behavior works at ~375px, ~768px, ~1200px: PASS
+- No horizontal scrolling on mobile: PASS
+- Keyboard focus is visible when tabbing (nav + form): PASS
+- Contact form required fields still work: PASS
+- Work page projects grid still works: PASS
+- Table still has caption + headers: PASS
+- Images/media load properly: PASS
+
+D) VALIDATION (PASS/FAIL)
+- index.html: 0 errors ____
+- about.html: 0 errors ____
+- work.html: 0 errors ____
+- contact.html: 0 errors ____
+
+E) CHANGE LOG (at least 8 specific changes)
+1) Added display: flow-root to header nav ul in styles.css so the navigation list contains its floated items.
+2) Included images of my art and content related images onto home, about, and work.html.
+3) Removed off of my CSS since it wasnt needed anymore.
+4) Improved the project card headings by adding heading hierarchy, changing h3 to h4 for the smaller featured sections.
+5) reviewed grammar mistakes that were spread throughout my coding, mostly found from the added images.
+6) Added descriptions for the images added of my art to give the user a better understanding of my art style and artistic direction.
+7) Included a link to my about page in index.html for an easier way for the user to get to know more about me and my art.
+8) While creating more improvements to my site and trying to add additional images, the stackable projects weren't expressing the interactive elements. I added a </div> before the </section> and data table section that I must have forgotten when adding more code. 
